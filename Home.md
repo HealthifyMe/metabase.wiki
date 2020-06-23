@@ -1,1 +1,3 @@
-Welcome to the metabase wiki! __BY: MOHAMMED ISRAIL__
+bugcrowd https://bugcrowd.com/juniorhero
+
+Welcome to the metabase wiki! 
